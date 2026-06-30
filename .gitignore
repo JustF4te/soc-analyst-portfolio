@@ -1,0 +1,43 @@
+# Personal notes — keep these LOCAL, never push.
+# Convention: prefix any file you want kept private with an underscore ( _ ).
+_*.md
+
+# Templates & the filled example — local working files, not for the public repo.
+templates/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor cruft
+.vscode/
+.idea/
+*.swp
+*~
+
+# Lab artifacts you should NEVER commit (they can be large or contain real malware samples)
+# Keep your write-up; don't push the raw evidence files.
+*.pcap
+*.pcapng
+*.evtx
+*.raw
+*.mem
+*.vmem
+*.dmp
+*.zip
+*.7z
+*.rar
+*.iso
+*.bin
+*.exe
+*.dll
+samples/
+artifacts/
+evidence/
+
+# But DO keep screenshots that illustrate your write-ups
+!*.png
+!*.jpg
+!*.jpeg
+!images/
